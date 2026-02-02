@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+rapidocr-onnxruntime
+opencc-python-reimplemented
+opencv-python
+fastmrz
